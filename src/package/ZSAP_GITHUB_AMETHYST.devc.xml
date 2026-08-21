@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns:adtcore="http://www.sap.com/adt/core"
+         xmlns="http://www.sap.com/adt/packages">
+  <!--
+  *======================================================================*
+  * Package         : ZSAP_GITHUB_AMETHYST
+  * Description     : SAP GitHub Amethyst - Custom Development Package
+  * DD ID           : ZDDE-000001
+  * FS ID           : ZFSE-000001
+  *----------------------------------------------------------------------*
+  * Modification Log:
+  * Date          | Developer      | Transport    | Description
+  * 2026-08-21    | amol.khake     | ZGHK000001   | Initial Creation
+  *======================================================================*
+  -->
+  <adtcore:packageRef adtcore:name="ZSAP_GITHUB_AMETHYST"/>
+  <adtcore:description>SAP GitHub Amethyst - Custom Development Package | ZDDE-000001</adtcore:description>
+  <adtcore:responsible>amol.khake</adtcore:responsible>
+  <applicationComponent>CA</applicationComponent>
+  <transportLayer>ZDEV</transportLayer>
+  <packageType>development</packageType>
+</package>
