@@ -1,19 +1,20 @@
 /*
 *======================================================================*
 * CDS View       : Z_I_LANGUAGE
-* Description    : Language Interface View EN & DE | ZDDE-000001
+* Description    : Language Interface View EN only | ZDDE-000001
 * DD ID          : ZDDE-000001
 * FS ID          : ZFSE-000001
 *----------------------------------------------------------------------*
 * Modification Log:
 * Date          | Developer      | Transport    | Description
 * 2026-08-21    | amol.khake     | ZGHK000001   | Initial Creation
+* 2026-08-21    | amol.khake     | ZGHK000002   | Removed DE language filter
 *======================================================================*
 */
 
 @AbapCatalog.viewEnhancementCategory: [#NONE]
 @AccessControl.authorizationCheck: #CHECK
-@EndUserText.label: 'Language Interface View EN-DE | ZDDE-000001'
+@EndUserText.label: 'Language Interface View EN only | ZDDE-000001'
 @Metadata.ignorePropagatedAnnotations: true
 
 @ObjectModel.usageType: {
@@ -34,4 +35,3 @@ define view entity Z_I_LANGUAGE
 
 }
 where Lang.Language = 'EN'
-   or Lang.Language = 'DE'
