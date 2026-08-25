@@ -9,6 +9,7 @@
 * Date          | Developer      | Transport    | Description
 * 2026-08-21    | amol.khake     | ZGHK000001   | Initial Creation
 * 2026-08-21    | amol.khake     | ZGHK000002   | Removed DE language filter
+* 2026-08-25    | automated-bot  | ZGHK000003   | Changed language filter from EN to DE
 *======================================================================*
 */
 
@@ -34,4 +35,4 @@ define view entity Z_I_LANGUAGE
       LangText.LanguageName  as LanguageName
 
 }
-where Lang.Language = 'EN'
+where Lang.Language = 'DE'
